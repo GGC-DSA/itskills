@@ -1,0 +1,183 @@
+:root {
+  --primaryButtonColor: #FF0000;
+  --primaryButtonRadius: 12px;
+  --primaryButtonHover: darkred;
+  --primaryButtonText: white;
+}
+
+/* General body styling */
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #36d352, #ace5bc);
+  min-height: 100vh;
+}
+
+/* Buttons */
+.my-btn-primary {
+    background-color: var(--primaryButtonColor);
+    border-radius: var(--primaryButtonRadius);
+}
+
+.my-btn-primary:hover {
+    background-color: var(--primaryButtonHover);
+    color: var(--primaryButtonText);
+}
+
+/* Center the form container */
+form {
+  background: #fff;
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0px 5px 20px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 400px;
+  margin-bottom: 30px;
+}
+
+/* Style form labels and inputs */
+.form-label {
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+.form-control {
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* Style submit button */
+.btn-primary {
+  background-color: #4a90e2;
+  border: none;
+  border-radius: 8px;
+  padding: 10px;
+  margin-top: 15px;
+  width: 100%;
+  transition: background-color 0.3s ease;
+}
+
+/* Timeline styles */
+.timeline {
+  list-style: none;
+  position: relative;
+  padding-left: 20px;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 15px;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: #4a90e2;
+}
+
+.timeline li {
+  position: relative;
+  margin-bottom: 30px;
+}
+
+.timeline-badge {
+  position: absolute;
+  left: -90px;
+  top: 0;
+  background: #4a90e2;
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+.timeline-panel {
+  background: #fff;
+  padding: 15px 20px;
+  border-radius: 10px;
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.05);
+}
+
+/* Responsive layout */
+@media (max-width: 600px) {
+  form, .form-select, .timeline-panel {
+    width: 100%;
+  }
+
+  .timeline::before {
+    left: 5px;
+  }
+
+  .timeline-badge {
+    left: -25px;
+  }
+}
+
+.form-select{
+    width: 150px;
+    margin-left: 10px;
+    border-width: small;
+    border-color: black;
+    font-weight: 600;
+}
+
+.timelineContainer{
+    background-color: #fff;
+    border-color: black;
+    margin-bottom: 10px;
+}
+
+footer{
+  margin-top: 40px;
+  background-image: url("/src/Frontend/footer.jpg");
+  background-size: cover;
+  height: 50px;
+}
+
+a:hover {
+  color: red;
+}
+
+.footer-row {
+  display: flex;
+  justify-content: space-between;
+}
+
+.legend {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;              
+  background: rgba(255, 255, 255, 0.8);
+  padding: 10px 15px;
+  border-radius: 12px;
+  text-align: center;
+  max-width: 100%;
+  box-sizing: border-box;
+  margin: 0 auto;
+}
+
+.legend .step {
+  background-color: #007bff;
+  color: white;
+  border-radius: 50%;
+  padding: 5px 10px;
+  margin: 0 6px;
+  font-weight: bold;
+}
+
+/* Optional: make it adapt nicely on very small screens */
+@media (max-width: 480px) {
+  .legend {
+    font-size: 0.9rem;
+    padding: 8px;
+  }
+
+  .legend .step {
+    padding: 4px 8px;
+    margin: 0 4px;
+  }
+}
+
+
+
+
+

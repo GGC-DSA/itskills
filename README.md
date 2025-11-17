@@ -6,13 +6,18 @@ This tool is designed to assist IT students in exploring different entry-level p
 __Spring 2025 Scope:__
 Further develop the website tool by cleaning, analyzing, and creating visualizations from webscraped job posting sites such as LinkedIn, Glassdoor, and Indeed.com. These results will be used to attain the top 5-10 jobs and their correlating primary technical and soft skills depending on major or field. The user selected job/skill will result in the tool displaying courses that teach those necessary skills, ensuring the student will learn the skills necessary to attain their dream job. The team is working to update and revamp the current website to be more interactive and dynamic for users. 
 
+__Updates Fall 2025:__
+GrizzlyPaths is a web application that is meant to help upcoming IT majors by showing them a road map of skills that will be required for jobs in the desired industry. Our focus is on creating a road map that will display 10 job titles that will be displayed based on the occurrence within multiple job searching websites. As they choose the job, hard and soft skills will then be displayed based on importance from a variety of companies. Those skills will have corresponding courses at Georgia Gwinnett College that students must attend. 
+
 ## Project Demo Video
+### Fall '25: 
 ### Spring '25: [Spring 2025 Presentation](https://drive.google.com/file/d/1bj1rbmg5UvHdfhg2SQcOoPqxyHSE80DV/view)
 ### Fall '23: [Fall 2023 Presentation](https://github.com/GGC-DSA/itskills/assets/60529957/c88c3360-a92b-4571-852c-53548882d7f2)
 ### Spring '23:  [Grizzly Insights Screencast](https://github.com/GGC-DSA/itskills/blob/main/media/Spr%20'23/ItSkills%20Screencast%20Spring%202023.mp4)
 ### Summer '21: [Hugh Smith Presentation](https://github.com/GGC-DSA/itskills/blob/main/media/Sum%20'21/Presentation.mp4)
 
 ## Project Website
+### Fall '25: 
 ### Spring '25: [Grizzly Paths Website Link](https://itskills-1.onrender.com/)
 ### Spring '23: [Grizzly Path](ggc-dsa.github.io/itskills/)
 
@@ -24,9 +29,14 @@ Further develop the website tool by cleaning, analyzing, and creating visualizat
 ### Spring '23: [Grizzly Insights Notebook](https://github.com/GGC-DSA/itskills/blob/main/Spr%20'23/Grizzly_Insights.ipynb)
 
 ## Final Report
+### Fall '25: 
 ### Spring '25: [Spring 2025 Final Report](https://github.com/GGC-DSA/itskills/blob/main/docs-Spring2025/final_files/Final%20Project%20Report%201.pdf)
 ### Fall '23: [Fall 2023 Final Report](https://github.com/GGC-DSA/itskills/blob/main/Fall%202023/Report/Fall_2023_Report.pdf)
 ### Spring '23: [Grizzly Insights Final Report](https://github.com/GGC-DSA/itskills/blob/main/Spr%20'23/Grizzly%20Insights%20Final%20Report.pdf)
+
+## Fall '25 Team
+* Students: Sidibaba Simpara - Project Manager & UI/UX design, Hieu Do - Lead Programmer & Documentation Lead, Charles Sarpong - Testing Lead, William Chokbengboune - Data Modeler & Client Liaison
+* Advisor: Dr. Anca Doloc-Mihu
 
 ## Spring '25 Team
 * Student: Michelle Webb - Data Analyzer/Project Manager, Nikhita Nikhita- Visualization/Project Documenter, Krishan Bhalsod - Data Modeler/Data Analyzer/data cleaning/collection, Lucas Leon Visualization/Client_Liason
@@ -64,6 +74,9 @@ Further develop the website tool by cleaning, analyzing, and creating visualizat
 * ITEC 2140 Introduction to Java, Profession Xin Xu, April 28, 2021
 
 ## Technology
+### Fall '25
+* [Firebase](https://firebase.google.com/)
+* HTML/CSS, JavaScript, React.js, Chart.js, Vite, Vitest
 ### Spring '25
 * [Colab Notebook](https://colab.google/)
 * [PowerBi](https://app.powerbi.com/home?experience=power-bi)
@@ -112,7 +125,35 @@ I utilized the website kaggle.com to obtain the job listing datasets, Microsoft 
         * Worked through list to create common word and skill set dictionaries
         * Formatted to put back into Python coding to build dictionaries
     7. Created analysis loop to filter out common words and filter down to skill words
-    8. Created histogram plot to display skills words in a ranked order     
+    8. Created histogram plot to display skills words in a ranked order
+
+__Updates Fall 2025:__
+
+1. [Install Visual Studio Code](https://code.visualstudio.com/download)
+2. [Install Git](https://git-scm.com/downloads)
+3. [Install Node.js](https://nodejs.org/en/download)
+    * **3.1: Verify installation**
+        * `node -v`
+        * `npm -v`
+4. **Clone the repository:**
+    * `git clone https://github.com/GGC-SD/GrizzlyPaths.git`
+    * `cd GrizzlyPaths/docs-Fall2025`
+5. **Install project dependencies:**
+    * React-router-dom: `npm install react-router-dom`
+    * Bootstrap: `npm install bootstrap@5.3.3`
+    * Bootstrap-icon: `npm install bootstrap-icons`
+    * Vite: `npm install -D vite`
+    * React-chartjs-2: `npm install react-chartjs-2`
+    * Paraphase: `npm install papaparse`
+    * Csv-parser: `npm install csv-parser`
+    * Firebase CLI globally for deployment: `npm install -g firebase-tools`
+    * Install Firebase SDK in the project: `npm install firebase`
+    * Vitest: `npm install -D vitest`
+    * Jest: `npm install -D jest`
+6. **Run the project:**
+    * `npm run dev`
+7. **Run the test:**
+    * `npm run test`
 
 ## Usage
 1. Open up colab Notebook for project
@@ -160,6 +201,12 @@ I utilized the website kaggle.com to obtain the job listing datasets, Microsoft 
 * [Simply Hired CSV files](https://github.com/GGC-DSA/itskills/tree/main/Spr%20'23/SimplyHiredData)
 
 ## Main methods for Analysis, ML/AI
+### Fall '25
+- Firebase - Log in page with full function.
+- Show the general of student information in dashboard.
+- There is a general list of 3000/4000 recommended courses in each major.
+- Have a donut chart to show to top 5 jobs for each major.
+
 ### Spr '25: 
 - Python - value counts
 - Prince module for MCA
